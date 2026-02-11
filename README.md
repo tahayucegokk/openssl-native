@@ -249,22 +249,7 @@ Typical operations on Apple M1 Pro:
 
 MIT License - see [LICENSE](LICENSE) file
 
-## Contributing
-
-Contributions welcome! Please:
-1. Fork the repository
-2. Create a feature branch
-3. Add tests for new features
-4. Ensure all tests pass
-5. Submit a pull request
-
-## Support
-
-- **Issues**: [GitHub Issues](https://github.com/tahayucegokk/openssl-nodejs/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/tahayucegokk/openssl-nodejs/discussions)
-
 ## Author
 
 **Taha Yücegök**
 - GitHub: [@tahayucegok](https://github.com/tahayucegokk)
-- Email: support@tahayucegok.com

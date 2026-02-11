@@ -2,7 +2,7 @@
 
 High-performance OpenSSL cryptographic operations for Node.js using native bindings (N-API).
 
-[![npm version](https://img.shields.io/npm/v/@tahayucegok/openssl-native.svg)](https://github.com/tahayucegokkk)
+[![npm version](https://img.shields.io/npm/v/@tahayucegok/openssl-native.svg)](https://github.com/tahayucegokk)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Native C++ bindings to OpenSSL providing:

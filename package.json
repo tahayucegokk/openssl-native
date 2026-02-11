@@ -1,0 +1,87 @@
+{
+  "name": "openssl-native",
+  "version": "1.0.0",
+  "description": "OpenSSL bindings for Node.js - Enterprise-grade cryptographic operations",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "scripts": {
+    "install": "node-gyp rebuild",
+    "build": "node-gyp configure build",
+    "clean": "node-gyp clean",
+    "test": "node test/test.js",
+    "test:coverage": "node test/test.js",
+    "prepublishOnly": "npm run build && npm test",
+    "prepack": "npm run build"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "binding.gyp",
+    "src/**/*.cpp",
+    "src/**/*.h",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "openssl",
+    "crypto",
+    "cryptography",
+    "encryption",
+    "decryption",
+    "hash",
+    "aes",
+    "rsa",
+    "ecdsa",
+    "ecdh",
+    "hmac",
+    "pbkdf2",
+    "scrypt",
+    "sha256",
+    "sha512",
+    "security",
+    "native",
+    "napi",
+    "n-api",
+    "addon",
+    "performance",
+    "x509",
+    "certificate",
+    "jwt",
+    "signature",
+    "authentication"
+  ],
+  "author": {
+    "name": "Taha Yücegök",
+    "email": "support@tahayucegok.com",
+    "url": "https://github.com/tahayucegokk"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tahayucegokk/openssl-nodejs.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tahayucegokk/openssl-nodejs/issues",
+    "email": "support@tahayucegok.com"
+  },
+  "homepage": "https://github.com/tahayucegokk/openssl-nodejs#readme",
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/tahayucegok"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "os": [
+    "darwin",
+    "linux",
+    "win32"
+  ],
+  "dependencies": {
+    "node-addon-api": "^8.0.0"
+  },
+  "devDependencies": {
+    "node-gyp": "^12.2.0"
+  },
+  "gypfile": true
+}

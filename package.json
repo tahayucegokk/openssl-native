@@ -52,23 +52,10 @@
   ],
   "author": {
     "name": "Taha Yücegök",
-    "email": "support@tahayucegok.com",
+    "email": "tyucegok@gmail.com",
     "url": "https://github.com/tahayucegokk"
   },
   "license": "MIT",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/tahayucegokk/openssl-nodejs.git"
-  },
-  "bugs": {
-    "url": "https://github.com/tahayucegokk/openssl-nodejs/issues",
-    "email": "support@tahayucegok.com"
-  },
-  "homepage": "https://github.com/tahayucegokk/openssl-nodejs#readme",
-  "funding": {
-    "type": "github",
-    "url": "https://github.com/sponsors/tahayucegok"
-  },
   "engines": {
     "node": ">=14.0.0"
   },
